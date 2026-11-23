@@ -3,28 +3,28 @@
 class AgentTop < Formula
   desc "htop for local coding agents: processes, subagents, MCP servers, tokens and cost"
   homepage "https://github.com/kannandreams/agent-top"
-  version "0.29.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.29.0/agent-top-v0.29.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0c2bbbb40fb30a90ee0f383070b7caa697124719064a2f38bcdb6fbd1bcb7c42"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-aarch64-apple-darwin.tar.gz"
+      sha256 "68336f73318818ac149dcc1acd3c0d823e4534e24e3952d1604b304db684a739"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.29.0/agent-top-v0.29.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c49909358d51515f2376c5f34f28bd037d87be9cdca8b8b08e253630d42c7093"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-x86_64-apple-darwin.tar.gz"
+      sha256 "df5efda4af3ffe24056e675c40731017b9698e317bc1bb101ee3d55eee5b6d05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.29.0/agent-top-v0.29.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d6f7d406b965d41171d57fb884280b463451e57a95310208c9a7fbadc1b7a48d"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "38916ea9505621ef0e76d130e33c45d48c76128a200e40c19cbd1a06a95c1065"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.29.0/agent-top-v0.29.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e0da1ee5ef460e578cb7c75e67f4d27a1fd829330073c603127aee53d6614e3d"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "02d32bac1a0c6177edf6c498d5f1025a974e41a2c716ba77c92ae38964eb86cc"
     end
   end
 
