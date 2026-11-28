@@ -3,28 +3,28 @@
 class AgentTop < Formula
   desc "htop for local coding agents: processes, subagents, MCP servers, tokens and cost"
   homepage "https://github.com/kannandreams/agent-top"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-aarch64-apple-darwin.tar.gz"
-      sha256 "68336f73318818ac149dcc1acd3c0d823e4534e24e3952d1604b304db684a739"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.31.0/agent-top-v0.31.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1923e5cbecb2a1f0bb49b8180b0c88404905639b3b372a4e4f64cf54534daa16"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-x86_64-apple-darwin.tar.gz"
-      sha256 "df5efda4af3ffe24056e675c40731017b9698e317bc1bb101ee3d55eee5b6d05"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.31.0/agent-top-v0.31.0-x86_64-apple-darwin.tar.gz"
+      sha256 "de8fe8ffa60043dc31c13f878e065196f0e7b1e700089bdba4c742f8ac792ca7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "38916ea9505621ef0e76d130e33c45d48c76128a200e40c19cbd1a06a95c1065"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.31.0/agent-top-v0.31.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b0d3bdfc60d9ac2ebcc35e03a12ee6b20865fc89c474769da60712172309257"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.30.0/agent-top-v0.30.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "02d32bac1a0c6177edf6c498d5f1025a974e41a2c716ba77c92ae38964eb86cc"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.31.0/agent-top-v0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "16532d6c4617c3ab7a1b0628acd2011f3d00aa50097c1924478a919a51a0f7cb"
     end
   end
 
