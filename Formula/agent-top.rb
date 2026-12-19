@@ -3,28 +3,28 @@
 class AgentTop < Formula
   desc "htop for local coding agents: processes, subagents, MCP servers, tokens and cost"
   homepage "https://github.com/kannandreams/agent-top"
-  version "0.32.2"
+  version "0.32.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.2/agent-top-v0.32.2-aarch64-apple-darwin.tar.gz"
-      sha256 "d31ed384084aa4057f0f05190c5459b8be5110fb8a3214683d0d97a3cc78ca60"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.3/agent-top-v0.32.3-aarch64-apple-darwin.tar.gz"
+      sha256 "b33c83a47df698850ad4df14b3dfdbbb61b8b355bd26d2cae29756557eda30c8"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.2/agent-top-v0.32.2-x86_64-apple-darwin.tar.gz"
-      sha256 "0786f94e6c97dea65c04b5f4374dd7e49ca077267dcbf8334a790facc3fb07f3"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.3/agent-top-v0.32.3-x86_64-apple-darwin.tar.gz"
+      sha256 "7852c1bd0fd58bdd0ef14c9d2e16123ca6b4ecc249af0778eda0b0535468b42a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.2/agent-top-v0.32.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "14984a786e98e46bba8a32e24b0f10fe25a098ee376db5c8ca3c8d228e0d9275"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.3/agent-top-v0.32.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1ba9eec88fa2b3f99160b3432219e7e7e63130c0c6699c88a2a2e35888b19637"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.2/agent-top-v0.32.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b74a2384255c30bbf945279bc2856e15a9cc45cf1050656499ada50c2a0ad29a"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.32.3/agent-top-v0.32.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4786c7c3eef1b3c4329a75ee6828575673ca4e2525c56296a5fbdabcef1b9e13"
     end
   end
 
