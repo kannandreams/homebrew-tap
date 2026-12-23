@@ -3,28 +3,28 @@
 class AgentTop < Formula
   desc "htop for local coding agents: processes, subagents, MCP servers, tokens and cost"
   homepage "https://github.com/kannandreams/agent-top"
-  version "0.33.0"
+  version "0.34.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.33.0/agent-top-v0.33.0-aarch64-apple-darwin.tar.gz"
-      sha256 "06f5fb374fc48aefcd6c9bfa747646e6c40cdfa250ce7424efce35e6fbbea3ec"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.34.0/agent-top-v0.34.0-aarch64-apple-darwin.tar.gz"
+      sha256 "141b9db38e29bc4746e69c01217c8c4dac9e627b79254af93c1324a0442cb728"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.33.0/agent-top-v0.33.0-x86_64-apple-darwin.tar.gz"
-      sha256 "37f7b28087e2e6ede3aa6496fc19730a742264cb60c980c731729c478f912160"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.34.0/agent-top-v0.34.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f8f50d86d7af4f4dbb68e9154dd7e267dcea6493358b6e611ec79cd97e747eea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.33.0/agent-top-v0.33.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2beda0d5056c77e57a083ce79e3af1d5c2fb02136499e49fe2ebf53b5c39c863"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.34.0/agent-top-v0.34.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e06360c5ccdb3f2e2c3ad68aacf142f50d6de5b15b729a313fe0215c63c2d376"
     end
     on_intel do
-      url "https://github.com/kannandreams/agent-top/releases/download/v0.33.0/agent-top-v0.33.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4c1db8e4ee9b2c0fc10c70ddc069e834581e559d032923555e5eec5e9e4ae94d"
+      url "https://github.com/kannandreams/agent-top/releases/download/v0.34.0/agent-top-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "68c7dfd8f15b3b76902eccfe1370449b067e617a247df7024fdb7a49711833f5"
     end
   end
 
